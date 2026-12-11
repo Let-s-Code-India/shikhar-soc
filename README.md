@@ -169,6 +169,6 @@ This is a design and verification project. It has not been manufactured, validat
 
 ---
 
-Copyright (c) 2026 Ayush Giri and Let's Code India
+Copyright (c) 2026 Let's Code India
 
 <sub>Third-party code and its licenses: [third_party/NOTICES.md](third_party/NOTICES.md)</sub>
